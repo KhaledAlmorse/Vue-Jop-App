@@ -1,0 +1,75 @@
+{
+  "jobs": [
+    {
+      "id": "3",
+      "type": "Part-Time",
+      "title": "UI/UX Designer",
+      "description": "Design modern and user-friendly interfaces for web and mobile applications.",
+      "salary": "$35K - $45K",
+      "location": "Remote",
+      "company": {
+        "name": "Instabug",
+        "description": "Instabug helps mobile teams monitor, prioritize, and debug performance issues.",
+        "contactEmail": "careers@instabug.com",
+        "contactPhone": "+20 2 22670100"
+      }
+    },
+    {
+      "id": "4",
+      "type": "Full-Time",
+      "title": "DevOps Engineer",
+      "description": "Manage CI/CD pipelines, Docker containers, and cloud infrastructure on AWS.",
+      "salary": "$80K - $100K",
+      "location": "Giza, Egypt",
+      "company": {
+        "name": "IBM Egypt",
+        "description": "IBM is a global technology company specializing in cloud computing and AI.",
+        "contactEmail": "careers@ibm.com",
+        "contactPhone": "+20 2 35370000"
+      }
+    },
+    {
+      "id": "5",
+      "type": "Internship",
+      "title": "Junior Web Developer",
+      "description": "Assist in developing web applications using HTML, CSS, and JavaScript.",
+      "salary": "$10K - $15K",
+      "location": "Cairo, Egypt",
+      "company": {
+        "name": "ITWorx",
+        "description": "ITWorx delivers digital transformation and software engineering services.",
+        "contactEmail": "internships@itworx.com",
+        "contactPhone": "+20 2 33364111"
+      }
+    },
+    {
+      "id": "6",
+      "type": "Full-Time",
+      "title": "Full Stack Developer",
+      "description": "Build scalable web platforms using Node.js, React, and cloud services.",
+      "salary": "$75K - $95K",
+      "location": "Dubai, UAE",
+      "company": {
+        "name": "Careem",
+        "description": "Careem is a leading super app offering ride-hailing, food delivery, and payments.",
+        "contactEmail": "careers@careem.com",
+        "contactPhone": "+971 4 440 5222"
+      }
+    },
+    {
+      "id": "9fd2",
+      "type": "Full-Time",
+      "title": "senior frontend developer 147",
+      "description": "xxx",
+      "salary": "Under $50K",
+      "location": "mansoura",
+      "company": {
+        "name": "Manaras",
+        "description": "",
+        "contactEmail": "khaledmanea0077@gmail.com",
+        "contactPhone": "01098101014"
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

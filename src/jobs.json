@@ -1,0 +1,19 @@
+{
+  "jobs": [
+    {
+      "id": "c8f8",
+      "type": "Full-Time",
+      "title": "senior frontend developer7778",
+      "description": "",
+      "salary": "$50K - $60K",
+      "location": "mansouraz",
+      "company": {
+        "name": "Manaras",
+        "description": "",
+        "contactEmail": "khaledmanea0077@gmail.com",
+        "contactPhone": "01098101014"
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
